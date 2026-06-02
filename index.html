@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A Special Surprise | Mukti</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- মূল কন্টেইনার -->
+<div id="story-container">
+  
+  <!-- পেজ ১: মারামারি সিন -->
+  <div class="page active" id="page1">
+    <div class="premium-card cute-mode">
+      <div class="card-badge">Scene 01: The Mistake 🌸</div>
+      
+      <!-- লোকাল ফোল্ডার থেকে ১০০% লোড হওয়া গ্যারান্টিড লাইভ MP4 ভিডিও -->
+      <div class="gif-wrapper">
+        <video autoplay loop muted playsinline class="cute-gif-file">
+          <source src="./fight.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      
+      <p class="story-speech">"উইশ করেছ কিন্তু গিফট দাওনি কেন? নাও মার খাও!" 😤💥</p>
+      <p class="story-sub">আমি জানি, তোমার স্পেশাল দিনে উইশ করলেও কোনো সুন্দর গিফট দিয়ে তোমার মুখে হাসি ফোটাতে পারিনি... সত্যিই খুব ভুল হয়ে গেছে।</p>
+      <button class="action-btn" onclick="nextPage(2)">একটু শোনো না... 🥺👉👈</button>
+    </div>
+  </div>
+
+  <!-- পেজ ২: পায়ের কাছে শুয়ে ক্ষমা চাওয়ার সিন -->
+  <div class="page" id="page2">
+    <div class="premium-card cute-mode">
+      <div class="card-badge">Scene 02: The Apology 🎈</div>
+      
+      <!-- দ্বিতীয় লোকাল ফোল্ডার থেকে ১০০% লোড হওয়া গ্যারান্টিড লাইভ MP4 ভিডিও -->
+      <div class="gif-wrapper">
+        <video autoplay loop muted playsinline class="cute-gif-file">
+          <source src="./sorry.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      
+      <p class="story-speech">"প্লিজ আর রাগ করে থেকো না, কিউট..." 🥺❤️</p>
+      <p class="story-sub">দামি কোনো গিফট হয়তো দিতে পারিনি, তাই নিজের হাতে কোড করে তোমার জন্য এই ছোট্ট থ্রি-ডি সারপ্রাইজটা বানালাম। প্লিজ রাগটা ভেঙে এটা একটু দেখো?</p>
+      <button class="action-btn" onclick="nextPage(3)">See Your Surprise 🎁</button>
+    </div>
+  </div>
+
+  <!-- পেজ ৩: ফাইনাল উইশ -->
+  <div class="page" id="page3">
+    <div class="professional-wish">
+      <h1 class="gradient-title">Happy Belated Birthday, Mukti! 💖</h1>
+      <p class="sub-caption">ইউ আর দ্য কিউটেস্ট পারসন। সবসময় এমন মিষ্টি আর হাসিখুশি থেকো।</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- থ্রি-ডি হার্টের জন্য SVG পাথ -->
+<svg viewBox="0 0 600 552" style="display: none;">
+  <path d="M300,107.77C284.68,55.67,239.76,0,162.31,0,64.83,0,0,82.08,0,171.71c0,.48,0,.95,0,1.43-.52,19.5,0,217.94,299.87,379.69v0l0,0,.05,0,0,0,0,0v0C600,391.08,600.48,192.64,600,173.14c0-.48,0-.95,0-1.43C600,82.08,535.17,0,437.69,0,360.24,0,315.32,55.67,300,107.77"/>
+</svg>
+
+<!-- সিডিএন লাইব্রেরিস -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="./script.js"></script>
+
+</body>
+</html>
